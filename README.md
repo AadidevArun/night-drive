@@ -1,4 +1,4 @@
-<p align="center"><img src="media/banner.svg" alt="Night Drive" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Night Drive" width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/three.js-3D-00f0ff?style=for-the-badge&labelColor=0b0618" alt="three.js">
@@ -11,11 +11,11 @@
 
 ## ⚡ THE CHASE
 
-<p align="center"><img src="media/chase.gif" alt="Police chase gameplay" width="80%"></p>
+<p align="center"><img src="chase.gif" alt="Police chase gameplay" width="80%"></p>
 
 ## 🌉 THE JUMP
 
-<p align="center"><img src="media/jump.gif" alt="Drawbridge jump gameplay" width="80%"></p>
+<p align="center"><img src="jump.gif" alt="Drawbridge jump gameplay" width="80%"></p>
 
 ## 🎮 CONTROLS `// keyboard only`
 
@@ -56,8 +56,7 @@ night-drive/
 ├── src/           game code
 ├── models/        3D models (GLB)
 ├── tools/         Blender model builder
-├── lib/           three.js
-└── media/         banner and GIFs
+└── lib/           three.js
 ```
 
 Rebuild the models (needs Blender): `blender --background --python tools/build_models.py`
